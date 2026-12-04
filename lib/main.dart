@@ -66,7 +66,7 @@ import "package:path/path.dart" as path;
 import "package:path_provider/path_provider.dart"
     show getApplicationSupportDirectory;
 import "package:shake/shake.dart";
-import "package:window_manager/window_manager.dart";
+import "package:window_manager/legacy.dart";
 
 RotatingFileAppender? mainLogAppender;
 

@@ -10,7 +10,7 @@ plugins {
 
 android {
   namespace = "mn.flow.flow"
-  compileSdk = 36
+  compileSdk = 37
   ndkVersion = "28.2.13676358"
 
   buildFeatures {
@@ -18,20 +18,16 @@ android {
   }
 
   compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_11
-    targetCompatibility = JavaVersion.VERSION_11
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
 
     isCoreLibraryDesugaringEnabled = true
-  }
-
-  kotlinOptions {
-    jvmTarget = JavaVersion.VERSION_11.toString()
   }
 
   defaultConfig {
     applicationId = "mn.flow.flow"
     minSdk = flutter.minSdkVersion
-    targetSdk = 36
+    targetSdk = 37
     versionCode = flutter.versionCode
     versionName = flutter.versionName
   }
@@ -56,6 +52,12 @@ android {
     release {
       signingConfig = signingConfigs.getByName("release")
     }
+  }
+}
+
+kotlin {
+  compilerOptions {
+    jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
   }
 }
 

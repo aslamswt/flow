@@ -54,7 +54,7 @@ Future<List<List>> parseCsvFromFile(File file) async {
 
   final String lineBreaksNormalized = LineBreakNormalizer.normalize(parsed);
 
-  return CsvToListConverter(
-    eol: LineBreakNormalizer.terminator,
+  return const CsvDecoder(
+    dynamicTyping: true,
   ).convert(lineBreaksNormalized);
 }

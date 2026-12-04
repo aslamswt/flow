@@ -13,7 +13,7 @@ import "package:moment_dart/moment_dart.dart";
 import "package:shared_preferences/shared_preferences.dart";
 import "package:timezone/data/latest.dart" as tz;
 import "package:timezone/timezone.dart";
-import "package:window_manager/window_manager.dart";
+import "package:window_manager/legacy.dart";
 
 final Logger _log = Logger("NotificationsService");
 

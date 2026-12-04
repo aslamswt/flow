@@ -62,11 +62,7 @@ Future<String> generateCSVContent() async {
           .toList()
         ..insert(0, headers);
 
-  return const ListToCsvConverter().convert(
-    transformed,
-    convertNullTo: "",
-    eol: "\n",
-  );
+  return const CsvEncoder(lineDelimiter: "\n").convert(transformed);
 }
 
 /// Keeps spreadsheet apps from evaluating text cells as formulas
